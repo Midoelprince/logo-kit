@@ -8,7 +8,7 @@
 Arabic and English logos, works offline, no account</p>
 
 <p>
-  <a href="https://github.com/Midoelprince/logo-kit/releases/latest"><img src="https://img.shields.io/github/v/release/Midoelprince/logo-kit?style=flat-square&color=1f3f3a&label=release" alt="Latest release"></a>
+  <a href="https://github.com/Midoelprince/logo-kit/releases/latest"><img src="https://img.shields.io/github/v/release/Midoelprince/logo-kit?label=release&style=flat-square&color=1f3f3a" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Illustrator-2021%20or%20later-1f3f3a?style=flat-square" alt="Illustrator 2021 or later">
   <img src="https://img.shields.io/badge/Windows-tested-1f3f3a?style=flat-square" alt="Tested on Windows">
   <img src="https://img.shields.io/badge/macOS-not%20tested%20yet-888?style=flat-square" alt="Not tested on macOS yet">
