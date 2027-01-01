@@ -89,8 +89,8 @@
 
 أغلق Illustrator واحذف هذا المجلد:
 
-- في Windows: `%APPDATA%\Adobe\CEP\extensions\com.shamil.logokit`
-- في macOS: `~/Library/Application Support/Adobe/CEP/extensions/com.shamil.logokit`
+- المجلد في Windows هو `%APPDATA%\Adobe\CEP\extensions\com.shamil.logokit`
+- المجلد في macOS هو `~/Library/Application Support/Adobe/CEP/extensions/com.shamil.logokit`
 
 إذا لم تستخدم إضافات أخرى غير موقّعة، فاحذف أيضًا `PlayerDebugMode`. تجده في Windows تحت `HKEY_CURRENT_USER\Software\Adobe\CSXS.10` حتى `CSXS.13`. وفي macOS شغّل الأمر `defaults delete com.adobe.CSXS.10 PlayerDebugMode` وكرّره مع 11 و12 و13.
 
