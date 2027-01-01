@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>Logo Kit</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<main>
+  <section id="logo">
+    <header><h1 data-en="Your logo">شعارك</h1><button id="ui" class="link"></button></header>
+    <div id="slots"></div>
+    <button id="auto" data-en="Auto-fill">توزيع تلقائي</button>
+    <p class="hint" id="slotHint"></p>
+  </section>
+  <nav id="tabs" role="tablist" hidden>
+    <button role="tab" id="tab-shapes" data-tab="shapes" aria-controls="shapes"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ink" d="M12.45 2L16.5 6.05L11.55 11L7.5 6.95Z"/><path d="M5 15.5h14M8 20h8"/></svg><span data-en="Lockups">الأشكال</span></button>
+    <button role="tab" id="tab-lines" data-tab="lines" aria-controls="lines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><path d="M12 2v20M2 12h20"/></svg><span data-en="Grid">الشبكة</span></button>
+    <button role="tab" id="tab-pages" data-tab="pages" aria-controls="pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h12v14H8zM4 7v14h12"/><path class="ink" d="M14.3 7L17 9.7L13.7 13L11 10.3Z"/></svg><span data-en="Pages">الصفحات</span></button>
+    <button role="tab" id="tab-colors" data-tab="colors" aria-controls="colors"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ink" d="M12.45 2L16.5 6.05L11.55 11L7.5 6.95Z"/><path class="ink" d="M6.95 11.5L11 15.55L6.05 20.5L2 16.45Z"/><path class="ink" d="M17.95 11.5L22 15.55L17.05 20.5L13 16.45Z"/></svg><span data-en="Colors">الألوان</span></button>
+    <button role="tab" id="tab-tune" data-tab="tune" aria-controls="tune"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3v18M20 3v18M8 12h8M10 9l-3 3 3 3M14 9l3 3-3 3"/></svg><span data-en="Tuning">الضبط</span></button>
+  </nav>
+  <section id="shapes" role="tabpanel" aria-labelledby="tab-shapes" hidden>
+    <header><p class="hint" id="shapeHint"></p><button id="all" class="link"></button></header>
+    <label class="range"><span data-en="Spacing">المسافات</span><input id="spacing" type="range" min="0.5" max="1.8" step="0.05" value="1"><output id="spv">100%</output></label>
+    <div id="grid" class="cards"></div>
+  </section>
+  <section id="lines" role="tabpanel" aria-labelledby="tab-lines" hidden>
+    <p class="hint" data-en="Measured from your own logo. Press a part to leave it out.">مقيسة من رسم شعارك نفسه. اضغط الجزء حتى تستثنيه.</p>
+    <div id="show">
+      <label class="k-lines"><input type="checkbox" data-show="lines" checked><i></i><span data-en="Lines">الخطوط</span></label>
+      <label class="k-circles"><input type="checkbox" data-show="circles" checked><i></i><span data-en="Circles">الدوائر</span></label>
+      <label class="k-angles"><input type="checkbox" data-show="angles" checked><i></i><span data-en="Angles">الزوايا</span></label>
+    </div>
+    <div id="grids" class="cards one"></div>
+  </section>
+  <label id="langs" class="field" hidden><span data-en="Page language">لغة الصفحات</span><select id="lang"><option value="both" data-en="Arabic and English">العربية والإنجليزية</option><option value="ar" data-en="Arabic">العربية</option><option value="en" data-en="English">الإنجليزية</option></select></label>
+  <section id="pages" role="tabpanel" aria-labelledby="tab-pages" hidden>
+    <p class="hint" data-en="Brand guide pages worked out from your logo. Press a page to leave it out.">صفحات دليل الهوية محسوبة من شعارك. اضغط الصفحة حتى تستثنيها.</p>
+    <div id="pageCards" class="cards"></div>
+  </section>
+  <section id="colors" role="tabpanel" aria-labelledby="tab-colors" hidden>
+    <label class="field"><span data-en="Start from">ابدأ من</span><select id="source"></select></label>
+    <label class="field"><span data-en="Harmony">التناسق</span><select id="rule"></select></label>
+    <label class="range"><span data-en="Colors">عدد الألوان</span><input id="count" type="range" min="5" max="20" step="1" value="5"><output id="countv">5</output></label>
+    <header><h2 data-en="Pick a palette">اختر مجموعة</h2><button id="again" class="link" data-en="Make 3 new ones">توليد 3 جديدة</button></header>
+    <div id="palettes"></div>
+    <div id="colorCards" class="cards"></div>
+  </section>
+  <section id="tune" role="tabpanel" aria-labelledby="tab-tune" hidden>
+    <p class="hint" id="tuneHint"></p>
+    <div id="tuneCards" class="cards one"></div>
+  </section>
+</main>
+<footer><p id="msg" role="status"></p><button id="build" disabled><span id="buildText"></span><b class="wait" aria-hidden="true"><i></i><i></i><i></i></b></button><button id="export" hidden></button></footer>
+<script src="layout.js"></script><script src="grid.js"></script><script src="colors.js"></script><script src="pages.js"></script><script src="color-pages.js"></script><script src="tune.js"></script><script src="mono.js"></script><script src="preview.js"></script><script src="assign.js"></script><script src="panel.js"></script>
+</body></html>
